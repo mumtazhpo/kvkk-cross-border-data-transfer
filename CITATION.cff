@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as below."
+title: "Cross-Border Data Transfers Under Türkiye's KVKK: A Guide for Foreign Companies"
+authors:
+  - family-names: "Hacıpaşaoğlu"
+    given-names: "Erdem Mümtaz"
+    affiliation: "Vircon Legal"
+    website: "https://mumtazhacipasaoglu.com"
+repository-code: "https://github.com/mumtazhpo/kvkk-cross-border-data-transfer"
+url: "https://virconlegal.com/ai-compliance-hub/"
+license: CC-BY-4.0
+date-released: "2026-08-21"
